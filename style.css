@@ -518,7 +518,7 @@
     min-height: 100vh;
     padding: 100px 0;
     overflow: clip;
-    background: url("../portfolio/images/back1.jpeg") center/cover no-repeat;
+    background: url("back1.jpeg") center/cover no-repeat;
     border-bottom: 2px solid white;
 }
 
