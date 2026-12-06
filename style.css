@@ -790,7 +790,7 @@
 
 .contact {
     background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
-                url('../portfolio/images/back1.jpeg') center/cover no-repeat;
+                url('back1.jpeg') center/cover no-repeat;
     color: white;
     border-bottom: 2px solid white;
 }
